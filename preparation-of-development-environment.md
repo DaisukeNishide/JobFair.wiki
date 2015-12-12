@@ -4,6 +4,19 @@
 
 ### Precondition
 
+#### Installing VirtualBox.
+
+1. Visit Virtual Box Download Page: https://www.virtualbox.org/wiki/Downloads
+2. Download "VirtualBox 5.0.10 for OS X hosts" from above page.
+3. Install "VirtualBox".
+
+#### Installing Vagrant.
+
+1. Visit Vagrant WebPage: https://www.vagrantup.com/downloads.html
+2. Download "Vagrant for MAC OS X".
+3. Install "Vagrant".
+
+
 #### Installing Composer.
 
     $ curl -sS https://getcomposer.org/installer | php
