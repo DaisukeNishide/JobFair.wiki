@@ -2,6 +2,6 @@
 
 ## Technical Documents
 
-* [[ To prepare the development environment | to-prepare-the-development-environment ]]
+* [[ Preparation of development environment | preparation-of-development-environment ]]
 
 
