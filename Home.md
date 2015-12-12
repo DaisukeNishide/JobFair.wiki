@@ -2,6 +2,6 @@
 
 ## Technical Documents
 
-* [[Process of building development environment | hogehoge]]
+* [[ To prepare the development environment | to-prepare-the-development-environment ]]
 
 
