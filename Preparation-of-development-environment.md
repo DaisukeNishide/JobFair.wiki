@@ -96,7 +96,7 @@ The command below will takes time because that command includes download process
 
 #### Access "job-fair.dev" from your browser.
 
-    If it shows like below capture, it's working. ( capture photo will be uploaded later )
+If it shows like below capture, it's working. ( capture photo will be uploaded later )
 
 
 
