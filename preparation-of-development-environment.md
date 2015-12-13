@@ -73,6 +73,8 @@ The command below will takes time because that command includes download process
 
     $ vagrant up     ----- Only with this command, your virtual machine will be setup completely for development.
 
+† You should visit the [Vagrantfile] and check the setting and understand the initial setup shellscript for your information.
+
 #### Installing packages to the project.
 
     $ cd app
@@ -85,4 +87,3 @@ The command below will takes time because that command includes download process
 
     $ cp .env.example .env
     $ php artisan key:generate
-
