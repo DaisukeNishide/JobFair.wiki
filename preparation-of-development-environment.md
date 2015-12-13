@@ -73,7 +73,7 @@ The command below will takes time because that command includes download process
 
     $ vagrant up     ----- Only with this command, your virtual machine will be setup completely for development.
 
-† You should visit the [Vagrantfile] and check the setting and understand the initial setup shellscript for your information.
+† You should visit the [Vagrantfile](https://github.com/DaisukeNishide/JobFair/blob/develop/Vagrantfile) and check the setting and understand the initial setup shellscript for your information.
 
 #### Installing packages to the project.
 
@@ -87,3 +87,16 @@ The command below will takes time because that command includes download process
 
     $ cp .env.example .env
     $ php artisan key:generate
+
+
+#### Add hosts setting to your hosts file of Mac.
+
+    $ echo "192.168.33.10 job-fair.dev" | sudo tee -a /etc/hosts
+
+
+#### Access "job-fair.dev" from your browser.
+
+    If it shows like below capture, it's working. ( capture photo will be uploaded later )
+
+
+
