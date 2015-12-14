@@ -66,12 +66,14 @@ The command below will takes time because that command includes download process
 
 #### Clone this repository to your project repository.
 
+† Before this process, we should setup your ssh-key to our repository, so please share your ssh-key to Daisuke.
+
     $ git clone git@github.com:DaisukeNishide/JobFair.git
     $ cd JobFair
 
 #### Up your virtual machine using vagrant.
 
-    $ vagrant up     ----- Only with this command, your virtual machine will be setup completely for development.
+    $ vagrant up     ----- Only with this command, your virtual machine will be setup completely for development. While processing, it takes time.
 
 † You should visit the [Vagrantfile](https://github.com/DaisukeNishide/JobFair/blob/develop/Vagrantfile) and check the setting and understand the initial setup shellscript for your information.
 
