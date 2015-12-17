@@ -21,7 +21,7 @@
 
 The command below will takes time because that command includes download process of the vagrant box file which file size is 459MB.
 
-    $ vagrant add centos71 https://github.com/holms/vagrant-centos7-box/releases/download/7.1.1503.001/CentOS-7.1.1503-x86_64-netboot.box
+    $ vagrant box add centos71 https://github.com/holms/vagrant-centos7-box/releases/download/7.1.1503.001/CentOS-7.1.1503-x86_64-netboot.box
     $ vagrant box list
     centos71 (virtualbox, 0)
 
