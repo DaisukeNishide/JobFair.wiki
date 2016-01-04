@@ -12,9 +12,8 @@ So when you start to develop your feature, please follow git-flow branching tech
 
 ### 2. Please create your "feature" branch to do your task.
 
-    $ git flow feature start {Issue Name of Your task}
+    $ git flow feature start issue-{issue_number}
 
-{Issue name of Your Task} will be your "feature" branch name.
 
 ### 3. Please commit your change for each progress.
 
@@ -26,7 +25,7 @@ Then, when you create plain model file please commit it, and when you finish dev
 
 It's better to make each commit with well-grouped and well-organized for each task.
 
-    $ git add .
+    $ git add . || $ git add 
     $ git commit
 
 
@@ -34,7 +33,7 @@ It's better to make each commit with well-grouped and well-organized for each ta
 
     $ git checkout develop
     $ git pull origin develop
-    $ git checkout feature/{Your feature branch name}
+    $ git checkout feature/{Your feature branch}
     $ git flow feature rebase
 
 If you have any conflicts with latest "develop" branch, please merge it very carefully.
@@ -46,7 +45,7 @@ It's difficult to understanding how to solve the conflicts, so it's better to le
 
 ### 5. Please "publish" your "feature" branch when you finish your task.
 
-    $ git flow feature publish "Your feature branch name"
+    $ git flow feature publish {Your feature branch}
 
 ### 6. Please make "Pull Request" to your senior developers.
 
