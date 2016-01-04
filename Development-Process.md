@@ -38,7 +38,9 @@ It's better to make each commit with well-grouped and well-organized for each ta
     $ git flow feature rebase
 
 If you have any conflicts with latest "develop" branch, please merge it very carefully.
+
 If you cannot understand how you can merge that kind of conflicts, please ask first.
+
 It's difficult to understanding how to solve the conflicts, so it's better to learn from advises.
 
 
@@ -49,4 +51,5 @@ It's difficult to understanding how to solve the conflicts, so it's better to le
 ### 6. Please make "Pull Request" to your senior developers.
 
 Visit Github repository and make "Pull Request" to "develop" branch.
+
 Actually "develop" branch is set to default branch of this repository, so what you should do is only creating the "Pull Request" with writing "title" and "description" for the "Pull Request".
