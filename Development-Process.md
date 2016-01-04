@@ -19,8 +19,11 @@ So when you start to develop your feature, please follow git-flow branching tech
 ### 3. Please commit your change for each progress.
 
 For example, when you finish to make view, please commit your work.
+
 For example, when you finish to make migration file, please commit it.
+
 Then, when you create plain model file please commit it, and when you finish develop basic model functions please commit it also.
+
 It's better to make each commit with well-grouped and well-organized for each task.
 
     $ git add .
