@@ -5,17 +5,17 @@ So when you start to develop your feature, please follow git-flow branching tech
 
 ## When you start your feature.
 
-1. Please checkout latest "develop" branch from remote repository.
+### 1. Please checkout latest "develop" branch from remote repository.
 
     $ git checkout develop
     $ git pull origin develop
 
-2. Please create your feature branch to do your task.
+### 2. Please create your feature branch to do your task.
 
     $ git flow feature start {Issue Name of Your task}
 
 
-3. Please commit your change for each progress.
+### 3. Please commit your change for each progress.
 
 For example, when you finish to make view, please commit your work.
 For example, when you finish to make migration file, please commit it.
@@ -25,11 +25,11 @@ It's better to make each commit with well-grouped and well-organized for each ta
     $ git add .
     $ git commit
 
-4. Please "publish" your feature branch when you finish your task.
+### 4. Please "publish" your feature branch when you finish your task.
 
     $ git flow feature publish "Your feature branch name"
 
-5. Please make "Pull Request" to your senior developers.
+### 5. Please make "Pull Request" to your senior developers.
 
 Visit Github repository and make "Pull Request" to "develop" branch.
 Actually "develop" branch is set to default branch of this repository, so what you should do is only creating the "Pull Request" with writing "title" and "description" for the "Pull Request".
