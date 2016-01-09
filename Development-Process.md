@@ -6,11 +6,28 @@ So when you start to develop your feature, please follow git-flow branching tech
 ## When you start your feature.
 
 ### 1. Please checkout latest "develop" branch from remote repository.
+Please confirm “master” branch form your repository.
+
+    $git branch
+
+You have “master” branch in your repository.
 
     $ git checkout develop
     $ git pull origin develop
 
-### 2. Please create your "feature" branch to do your task.
+
+####You don't have “master” branch in your repository.
+
+    $ git branch master
+    $ git checkout -b master origin/master
+    $ git checkout develop
+    $ git pull origin develop
+
+### 2. Please initialize git-flow
+
+    $ git flow init
+
+### 3. Please create your "feature" branch to do your task.
 
     $ git flow feature start issue-{issue_number}
 
