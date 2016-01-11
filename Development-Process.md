@@ -3,9 +3,9 @@
 We will use git-flow branching techniques for our development flow.
 So when you start to develop your feature, please follow git-flow branching techniques.
 
-## When you start your feature.
+## Pre-Condition before your start your feature branch.
 
-### 1. Please initialize git-flow.
+### Please initialize git-flow.
 
     $ git flow init
 
@@ -36,12 +36,14 @@ But you can just push "Enter" for each questions like below.
     Support branches? [support/]                                        <------ Just Push [Enter] key.
     Version tag prefix? []                                              <------ Just Push [Enter] key.
 
-### 2. Please checkout latest "develop" branch from remote repository.
+## When you start your feature.
+
+### 1. Please checkout latest "develop" branch from remote repository.
 
     $ git checkout develop
     $ git pull origin develop
 
-### 3. Please create your "feature" branch to do your task.
+### 2. Please create your "feature" branch to do your task.
 
     $ git flow feature start issue-{issue_number}
 
