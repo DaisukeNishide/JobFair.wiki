@@ -10,6 +10,7 @@ So when you start to develop your feature, please follow git-flow branching tech
     $ git flow init -d
 
 By adding option “-d”, 5 branch's names are automatically named each default name.
+
 If you cannot initialize your repository as git-flow repository, please follow process below.
 
     $ git checkout -b master origin/master
