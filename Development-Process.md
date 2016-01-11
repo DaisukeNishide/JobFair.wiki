@@ -5,32 +5,45 @@ So when you start to develop your feature, please follow git-flow branching tech
 
 ## When you start your feature.
 
-### 1. Please checkout latest "develop" branch from remote repository.
-Please confirm “master” branch form your repository.
-
-    $git branch
-
-You have “master” branch in your repository.
-
-    $ git checkout develop
-    $ git pull origin develop
-
-
-####You don't have “master” branch in your repository.
-
-    $ git branch master
-    $ git checkout -b master origin/master
-    $ git checkout develop
-    $ git pull origin develop
-
-### 2. Please initialize git-flow
+### 1. Please initialize git-flow.
 
     $ git flow init
+
+If you cannot initialize your repository as git-flow repository, please follow process below.
+
+    $ git checkout -b master origin/master
+    $ git flow init
+
+
+When you run "git flow init" at your repository, you will be asked some questions from that process.
+But you can just push "Enter" for each questions like below.
+
+    $ git flow init
+    
+    Which branch should be used for bringing forth production releases?
+       - develop
+       - master
+    Branch name for production releases: [master]                       <----- Just Push [Enter] key.
+    
+    Which branch should be used for integration of the "next release"?
+       - develop
+    Branch name for "next release" development: [develop]               <------ Just Push [Enter] key.
+    
+    How to name your supporting branch prefixes?
+    Feature branches? [feature/]                                        <------ Just Push [Enter] key.
+    Release branches? [release/]                                        <------ Just Push [Enter] key.
+    Hotfix branches? [hotfix/]                                          <------ Just Push [Enter] key.
+    Support branches? [support/]                                        <------ Just Push [Enter] key.
+    Version tag prefix? []                                              <------ Just Push [Enter] key.
+
+### 2. Please checkout latest "develop" branch from remote repository.
+
+    $ git checkout develop
+    $ git pull origin develop
 
 ### 3. Please create your "feature" branch to do your task.
 
     $ git flow feature start issue-{issue_number}
-
 
 ### 3. Please commit your change for each progress.
 
