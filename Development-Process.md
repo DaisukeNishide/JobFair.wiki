@@ -7,8 +7,9 @@ So when you start to develop your feature, please follow git-flow branching tech
 
 ### Please initialize git-flow.
 
-    $ git flow init
+    $ git flow init -d
 
+By adding option “-d”, 5 branch's names are automatically named each default name.
 If you cannot initialize your repository as git-flow repository, please follow process below.
 
     $ git checkout -b master origin/master
@@ -35,6 +36,8 @@ But you can just push "Enter" for each questions like below.
     Hotfix branches? [hotfix/]                                          <------ Just Push [Enter] key.
     Support branches? [support/]                                        <------ Just Push [Enter] key.
     Version tag prefix? []                                              <------ Just Push [Enter] key.
+
+If you add option “-d”, 5 branch's names are automatically named each default name.
 
 ## When you start your feature.
 
