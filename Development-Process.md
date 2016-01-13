@@ -9,36 +9,12 @@ So when you start to develop your feature, please follow git-flow branching tech
 
     $ git flow init -d
 
-By adding option “-d”, 5 branch's names are automatically named each default name.
+“-d” is a option for git flow initialization, it will automatically set each git-flow branches as default names.
 
 If you cannot initialize your repository as git-flow repository, please follow process below.
 
     $ git checkout -b master origin/master
-    $ git flow init
-
-
-When you run "git flow init" at your repository, you will be asked some questions from that process.
-But you can just push "Enter" for each questions like below.
-
-    $ git flow init
-    
-    Which branch should be used for bringing forth production releases?
-       - develop
-       - master
-    Branch name for production releases: [master]                       <----- Just Push [Enter] key.
-    
-    Which branch should be used for integration of the "next release"?
-       - develop
-    Branch name for "next release" development: [develop]               <------ Just Push [Enter] key.
-    
-    How to name your supporting branch prefixes?
-    Feature branches? [feature/]                                        <------ Just Push [Enter] key.
-    Release branches? [release/]                                        <------ Just Push [Enter] key.
-    Hotfix branches? [hotfix/]                                          <------ Just Push [Enter] key.
-    Support branches? [support/]                                        <------ Just Push [Enter] key.
-    Version tag prefix? []                                              <------ Just Push [Enter] key.
-
-If you add option “-d”, 5 branch's names are automatically named each default name.
+    $ git flow init -d
 
 ## When you start your feature.
 
