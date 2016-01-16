@@ -55,9 +55,16 @@ If you cannot understand how you can merge that kind of conflicts, please ask fi
 It's difficult to understanding how to solve the conflicts, so it's better to learn from advises.
 
 
-### 5. Please "publish" your "feature" branch when you finish your task.
+### 5. Please "publish" or "push" your “feature” branch when you finish your task.
+
+If remote branch don't include {Your feature branch}, please "publish" your “feature” branch for making your “feature” branch in remote branch.
 
     $ git flow feature publish {Your feature branch}
+
+
+If remote branch include {Your feature branch}, please “push” your ”feature” branch.
+
+    $ git push origin {Your feature branch}
 
 ### 6. Please make "Pull Request" to your senior developers.
 
